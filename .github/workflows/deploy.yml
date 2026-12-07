@@ -84,3 +84,4 @@ jobs:
       actions: write
     steps:
       - uses: liskin/gh-workflow-keepalive@v1.2.1
+# re-enable-actions: 2026-12-08 push 以解除 GitHub 对 Actions 的禁用
